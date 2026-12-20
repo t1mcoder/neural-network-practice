@@ -1,0 +1,14 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+*.log
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+data/output/
+logs/
+
+/images.npy
+/table.npy
